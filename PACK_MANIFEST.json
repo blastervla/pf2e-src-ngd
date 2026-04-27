@@ -1,0 +1,14 @@
+{
+  "pack": {
+    "key": "pf2e-src-ngd",
+    "title": "PF2e Source: Night of the Gray Death",
+    "description": "PF2e content pack for source Night of the Gray Death.",
+    "sources": [
+      "ngd"
+    ]
+  },
+  "counts": {
+    "resource_instances": 26,
+    "source_instances": 1
+  }
+}

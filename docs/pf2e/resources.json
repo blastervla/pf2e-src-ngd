@@ -1,0 +1,166 @@
+{
+  "resources": [
+    {
+      "id": "blunt_the_final_blade__ngd_",
+      "name": "Blunt the FinaL Blade",
+      "path": "resources/spell_blunt_the_fina_l_blade_ngd.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "chakanaj__ngd_",
+      "name": "Chakanaj",
+      "path": "resources/monster_chakanaj_ngd.rpg",
+      "updated_at": "2026-04-15T14:13:08.052333"
+    },
+    {
+      "id": "gray_gardener_enforcer__ngd_",
+      "name": "Gray Gardener Enforcer",
+      "path": "resources/monster_gray_gardener_enforcer_ngd.rpg",
+      "updated_at": "2026-04-15T14:13:08.052333"
+    },
+    {
+      "id": "gray_gardener_director_general__ngd_",
+      "name": "Gray Gardener Director General",
+      "path": "resources/monster_gray_gardener_director_general_ngd.rpg",
+      "updated_at": "2026-04-15T14:13:08.052333"
+    },
+    {
+      "id": "feat_reminder_of_the_greater_fear__ngd_",
+      "name": "Reminder of the Greater Fear",
+      "path": "resources/feat_reminder_of_the_greater_fear_ngd.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_execution__ngd_",
+      "name": "Execution",
+      "path": "resources/feat_execution_ngd.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "tumblak__ngd_",
+      "name": "Tumblak",
+      "path": "resources/monster_tumblak_ngd.rpg",
+      "updated_at": "2026-04-15T14:13:08.052333"
+    },
+    {
+      "id": "conqueror_worm__ngd_",
+      "name": "Conqueror Worm",
+      "path": "resources/monster_conqueror_worm_ngd.rpg",
+      "updated_at": "2026-04-15T14:13:08.052333"
+    },
+    {
+      "id": "feat_discerning_gaze__ngd_",
+      "name": "Discerning Gaze",
+      "path": "resources/feat_discerning_gaze_ngd.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_gardener_s_resolve__ngd_",
+      "name": "Gardener's Resolve",
+      "path": "resources/feat_gardener_s_resolve_ngd.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "gray_death__ngd_",
+      "name": "Gray Death",
+      "path": "resources/monster_gray_death_ngd.rpg",
+      "updated_at": "2026-04-15T14:13:08.052333"
+    },
+    {
+      "id": "feat_terrifying_countenance__ngd_",
+      "name": "Terrifying Countenance",
+      "path": "resources/feat_terrifying_countenance_ngd.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "guillotine_golem__ngd_",
+      "name": "Guillotine Golem",
+      "path": "resources/monster_guillotine_golem_ngd.rpg",
+      "updated_at": "2026-04-15T14:13:08.052333"
+    },
+    {
+      "id": "feat_frightful_condemnation__ngd_",
+      "name": "Frightful Condemnation",
+      "path": "resources/feat_frightful_condemnation_ngd.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_executioner_weapon_training__ngd_",
+      "name": "Executioner Weapon Training",
+      "path": "resources/feat_executioner_weapon_training_ngd.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_strident_command__ngd_",
+      "name": "Strident Command",
+      "path": "resources/feat_strident_command_ngd.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_accurate_swing__ngd_",
+      "name": "Accurate Swing",
+      "path": "resources/feat_accurate_swing_ngd.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "gray_gardener__ngd_",
+      "name": "Gray Gardener",
+      "path": "resources/archetype_gray_gardener_ngd.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "nosoi_charm__ngd_",
+      "name": "Nosoi Charm",
+      "path": "resources/item_nosoi_charm_ngd.rpg",
+      "updated_at": "2026-04-20T18:19:34.228555+00:00"
+    },
+    {
+      "id": "keznin_nevarmo__ngd_",
+      "name": "Keznin Nevarmo",
+      "path": "resources/monster_keznin_nevarmo_ngd.rpg",
+      "updated_at": "2026-04-15T14:13:08.052333"
+    },
+    {
+      "id": "feat_voice_of_authority__ngd_",
+      "name": "Voice of Authority",
+      "path": "resources/feat_voice_of_authority_ngd.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "greater_nosoi_charm__ngd_",
+      "name": "Greater Nosoi Charm",
+      "path": "resources/item_greater_nosoi_charm_ngd.rpg",
+      "updated_at": "2026-04-20T18:19:34.229202+00:00"
+    },
+    {
+      "id": "ngd",
+      "name": "source_ngd",
+      "path": "resources/source_source_ngd.rpg",
+      "updated_at": "2026-03-23T01:11:35.851311"
+    },
+    {
+      "id": "worm_prophet__ngd_",
+      "name": "Worm Prophet",
+      "path": "resources/monster_worm_prophet_ngd.rpg",
+      "updated_at": "2026-04-15T14:13:08.052333"
+    },
+    {
+      "id": "gray_gardener_assassin__ngd_",
+      "name": "Gray Gardener Assassin",
+      "path": "resources/monster_gray_gardener_assassin_ngd.rpg",
+      "updated_at": "2026-04-15T14:13:08.052333"
+    },
+    {
+      "id": "riekanoy__ngd_",
+      "name": "Riekanoy",
+      "path": "resources/monster_riekanoy_ngd.rpg",
+      "updated_at": "2026-04-15T14:13:08.052333"
+    },
+    {
+      "id": "feat_harsh_judgment__ngd_",
+      "name": "Harsh Judgment",
+      "path": "resources/feat_harsh_judgment_ngd.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    }
+  ]
+}
